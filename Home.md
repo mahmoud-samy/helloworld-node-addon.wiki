@@ -4,7 +4,7 @@
 ```
 nvm install 6.4.0
 ```
-3. [ ] Install node-gyp
+3. [ ] Install [node-gyp](https://github.com/nodejs/node-gyp)
 ```
 npm install -g node-gyp
 npm install -g --production windows-build-tools
