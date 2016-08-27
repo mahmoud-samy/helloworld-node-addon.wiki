@@ -8,9 +8,6 @@ nvm install 6.4.0
 npm install -g node-gyp
 npm install -g --production windows-build-tools
 ```
-4. [ ] Download & Install latest [Python 2.7](https://www.python.org/ftp/python/2.7.11/python-2.7.11.amd64.msi)
-5. [ ] Add Python 2.7 to your PATH environment variable [i.e: **;C:\Python27**]
-6. [ ] C++ compiler (ex. [Visual Studio Community Edition 2013] (http://go.microsoft.com/fwlink/?LinkId=517284) or newer).
 
 ## Optional:
 - [ ] Install **going native** workshop from [Node School](http://nodeschool.io/)
