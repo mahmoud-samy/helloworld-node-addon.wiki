@@ -1,7 +1,7 @@
 1. [ ] Download & install [nvm](https://github.com/coreybutler/nvm-windows)
 2. [ ] Install node v4.5.0 or 6.4.0
 ```
-nvm install 6.4.0
+nvm install 4.5.0
 ```
 3. [ ] Install [node-gyp](https://github.com/nodejs/node-gyp)
 ```
